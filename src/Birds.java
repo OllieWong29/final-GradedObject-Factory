@@ -10,7 +10,7 @@ public class Birds {
         isParrot = false;
         Species = "Parakeet";
 
-    }//end of Shoes constructor
+    }//end of Birds constructor
 //PrintInfo
         public void PrintInfo(){
 
